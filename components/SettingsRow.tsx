@@ -1,4 +1,5 @@
 import React from "react";
+import Link from "next/link";
 
 interface SettingsRowProps {
   icon: React.ReactNode;
@@ -25,7 +26,6 @@ export function SettingsRow({ icon, label, value, href, onClick }: SettingsRowPr
   );
 
   if (href) {
-    const { default: Link } = require("next/link");
     return <Link href={href} className="block">{inner}</Link>;
   }
   return <button onClick={onClick} className="w-full text-left">{inner}</button>;
